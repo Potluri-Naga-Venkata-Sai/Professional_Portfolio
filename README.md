@@ -1,190 +1,168 @@
 <div align="center">
 
-<img src=".github/assets/name-banner.svg" alt="PAVAN KUMAR" />
+# Naga Venkata Sai Potluri
 
+### Robotics & Automation Engineer · AI & Software Developer
 
-### Competitive Programmer | AI/ML Engineer | Ambidextrous | Systems Builder | Artist
+**B.Tech CSE (AI & ML) @ Lovely Professional University · CGPA 8.02 · Class of 2027**
 
-[![LinkedIn](https://img.shields.io/badge/-%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/murthy0x05)
-[![Portfolio](https://img.shields.io/badge/🌐%20murthy0x05.me-111?style=flat-square)](https://murthy0x05.me)
-[![LeetCode](https://img.shields.io/badge/-%20LeetCode%201609-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/murthy0x05)
-[![CodeChef](https://img.shields.io/badge/-%20CodeChef%201605-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://codechef.com/users/murthy0x05)
-[![Codeforces](https://img.shields.io/badge/-%20Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/murthy1e9)
-[![Kaggle](https://img.shields.io/badge/-%20Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/murthy0x05)
-[![AtCoder](https://img.shields.io/badge/-%20AtCoder-222?style=flat-square&logo=atcoder&logoColor=white)](https://atcoder.jp/users/murthy1e9)
-[![GeeksforGeeks](https://img.shields.io/badge/-%20GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/murthy0x05)
-</div>
-
-
----
-
-## `> whoami`
-
-```python
-class PavanKumar:
-    name        = "Pavan Kumar"
-    alias       = "murthy0x05"
-    degree      = "B.Tech CSE-AIML @ LPU"
-    cgpa        = 9.38
-    role        = "AI Performance Engineer @ Deccan AI Experts"
-    focus       = ["LLM Fine-Tuning", "ML Systems", "Competitive Programming"]
-    streak      = "485+ days on LeetCode — still going"
-    github      = "3,185+ contributions in the last 12 months"
-
-    def mission(self):
-        return "Build intelligent systems that actually work at scale."
-```
-
----
-
-## `> experience`
-
-**AI Performance Engineer** — *Deccan AI Experts* `March 2026`
-
-```
-▲ +18% ROUGE-L     ▲ +15% BLEU     ▼ −22% hallucinated outputs
-```
-
-Fine-tuned large language models via supervised and instruction tuning. Evaluated outputs with ROUGE-1, ROUGE-2, ROUGE-L and BLEU. Conducted deep error analysis on low-scoring samples to drive targeted improvements.
-
-`LLM Fine-Tuning` · `PyTorch` · `Transformers` · `ROUGE` · `BLEU` · `Generative AI`
-
----
-
-## `> projects`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🏦 Credit Risk Assessment (ML)**
-
-`92.8% AUC` · `−15% missed defaults` · `+12% F1 over baseline`
-
-ML pipeline on 10k+ loan applications. Tackled 1:10 class imbalance with SMOTE. XGBoost decisively outperforms Logistic Regression.
-
-`Python` `XGBoost` `SMOTE` `scikit-learn` `Pandas`
-
-</td>
-<td width="50%" valign="top">
-
-**🌐 UDP DNS Resolver**
-
-`<5ms resolution` · `65% LRU cache hit rate` · `100+ concurrent queries`
-
-Built from scratch — Trie-based lookup, LRU caching, full UDP protocol. Zero dependencies.
-
-`C` `Trie` `LRU Cache` `UDP` `Networking`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📨 Apache Kafka Broker**
-
-`5,000+ msg/sec` · `multi-topic retrieval` · `log persistence`
-
-C++ message broker with offset management and binary serialization over TCP sockets.
-
-`Java` `C++` `TCP Sockets` `Kafka Protocol` `Serialization`
-
-</td>
-<td width="50%" valign="top">
-
-**✍️ Handwritten Digit Recognition (CNN)**
-
-`99% accuracy` · `60,000 MNIST images` · `real-time prediction UI`
-
-TensorFlow/Keras CNN with full preprocessing, tuning, and a deployed live prediction interface.
-
-`Python` `TensorFlow/Keras` `NumPy` `Matplotlib` `Jupyter`
-
-</td>
-</tr>
-</table>
-
----
-
-## `> stack`
-
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**AI / ML**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
----
-
-## `> competitive programming`
-
-<div align="center">
-
-| Platform | Rating | Status | Highlight |
-|----------|--------|--------|-----------|
-| 🟡 LeetCode | **1609** | Active | **485+ day streak · 800+ solved** |
-| 🟤 CodeChef | **1605** | ⭐⭐⭐ Div 2 | Global ranks: 235, 381, 637 · 20+ contests |
-| 🔵 Coding Ninjas | **1808** | Grand Master | Specialist · 10+ contests |
-| 🟢 GeeksForGeeks | **280+** | Active | 50d POTD streak · 60+ solved |
-| ⚫ GitHub | **3,185+** | Streak | Contributions — last 12 months |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naga-venkata-sai-potluri)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Potluri-Naga-Venkata-Sai)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Naga_Venkata_Sai/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/nagavenkatasaip1)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/potlurisai)
+[![Video Portfolio](https://img.shields.io/badge/Video%20Portfolio-22C55E?style=flat-square&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1SFNJbVUM0eo1OreCMr3veQY7eZYIgLA0/view?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nagavenkatasaipotluri@gmail.com)
 
 </div>
 
 ---
 
-## `> certifications`
+## Overview
 
-- 🍃 **MongoDB Fundamentals** — Hands-on NoSQL training · *GitHub Learning · Nov 2025*
-- 📐 **Design & Analysis of Algorithms** — Top 5% performance · *NPTEL · Feb 2025*
-
----
-
-## `> education`
-
-<div align="center">
-
-| Degree | Institution | Year | Score |
-|--------|-------------|------|-------|
-| B.Tech CSE-AIML | Lovely Professional University | 2023 – Present | **9.38 CGPA** |
-| Class XII · BIEAP | Narayana Junior College | 2021 – 2023 | **98.1%** |
-| Class X · BSEAP | Narayana Group of Schools | 2020 – 2021 | **99%** |
-
-</div>
+An interactive developer portfolio built with **React, TypeScript, Vite, Tailwind CSS, Framer Motion, MediaPipe, and Gemini 2.5 Flash**. Designed specifically for recruiters to explore my work across **Robotics, Automation, AI/ML, Full-Stack Web, and Systems Engineering** without hunting through walls of text.
 
 ---
 
-<div align="center">
+## Interactive Features
 
-**murthy0x05@gmail.com** · **+91 86884 77224** · [murthy0x05.me](https://murthy0x05.me)
+| Feature | What It Does |
+| :--- | :--- |
+| **ATLAS-Jr Robot Guide** | Animated bottom-left robot mascot with cursor-tracking blinking eyes, live acoustic soundwaves, mouth/chest equalizers, and body movement while explaining. Clicking it opens sample questions, auto-starts voice listening, walks recruiters through a **Guided Tour**, delivers a **30s Voice Pitch**, answers naturally with **Gemini 2.5 Flash**, and automatically scrolls/expands the matching portfolio section with a spotlight pulse. |
+| **Recruiter Side Rails** | Sticky desktop rails (`xl+`) — **Left:** availability status, At-a-Glance stats (`13` projects, `11` certs, `500+` DSA, `8.02` CGPA), scroll-spy nav, quick **Robotics / AI-ML CV** downloads, and **Video Portfolio** link. **Right:** multi-turn **Gemini AI Recruiter Chatbot** (with voice input/output) + quick connect & copy-email bar. |
+| **Hand-Gesture Navigation** | Opt-in, lazy-loaded **MediaPipe HandLandmarker** (`@mediapipe/tasks-vision`) webcam controller: hold hand in **Top / Bottom** zones for fast continuous scrolling, **Swipe Left / Right** to jump sections (with re-center hysteresis to prevent return-stroke double triggers), and **Closed Fist** to pause. |
+| **Per-Project `Run Pipeline`** | Every one of the 13 projects has an interactive workflow simulator modal showing step-by-step execution, live logs, outcome metrics, and an interactive **Human-in-the-Loop (HITL) Approve / Reject + duplicate-click check** on *LinkedIn AI Automation*. |
+| **JD Auto-Match** | Paste any Job Description (or pick a role preset) to compute a verified skill match score, see matching projects & certifications, note any unmatched growth keywords, and download the best-fit resume (**Robotics CV** vs **AI/ML CV**). |
+| **Collapsible + Full-Screen Views** | Compact accordion project categories, floating two-row **Certifications** marquee, and floating three-row **Skills** marquee — each with a **Full View** overlay (`Esc` / **Back** button) and filter controls. |
+| **Interactive Terminal v3.0** | Accessible from the bottom floating dock. Try `help`, `whoami`, `projects`, `robotics`, `aiml`, `skills`, `certifications`, `education`, `awards`, `resume`, `video`, `jd`, `contact`, or `neofetch`. |
+| **CV Preview & Downloads** | In-app PDF previewer modal with tabs for **Robotics Engineer**, **AI/ML Specialized**, and **Generalized** resumes. |
 
-![Visitor Count](https://komarev.com/ghpvc/?username=murthy0x05&style=flat-square&color=1d9e75&label=profile+views)
+---
 
+## Featured Projects (13 · 4 Tracks)
+
+### Robotics & Automation
+- **[Project Atlas — Autonomous 6-Axis Robot Controller](https://github.com/Potluri-Naga-Venkata-Sai/Naga_Venkata_Sai-s_Project_Atlas)** — Python/JS/Three.js industrial robot controller with inverse kinematics, swept-collision checking, Dijkstra 3D waypoint planning, and gripper-slip recovery (**34.4% faster execution**, **9.1% less joint movement**).
+- **[LinkedIn AI Automation Engine](https://github.com/Potluri-Naga-Venkata-Sai/LinkedIn-AI-Automation)** — Dual-scenario Make.com pipeline using NewsAPI, Google Gemini ranking/ghostwriting, HITL email webhook Approve/Reject gate, and Data Store idempotency deduplication.
+
+### AI / ML
+- **[Wood Knot & Decay Defect Detection System](https://github.com/Potluri-Naga-Venkata-Sai/wood_knot_defect_detection_system)** — PyTorch `MobileNetV3-Large` + FastAPI + Chart.js dashboard classifying 5 industrial timber surface defects in real time.
+- **[News Article Summarizer](https://github.com/Potluri-Naga-Venkata-Sai/News_Article_Summarizer)** · [Live Demo](https://news-article-summarizer-gd37.onrender.com) — BeautifulSoup/newspaper3k + Hugging Face BART abstractive summarizer (**+35% coherence**, **-40% parsing errors**, **88% ROUGE/coherence**).
+- **[Mood-Based Telugu Songs Recommendation](https://github.com/Potluri-Naga-Venkata-Sai/Mood-based-Telugu-Songs-Suggestion)** · [Live Demo](http://mood-based-telugu-songs-suggestion-fdawohzkelrctwjjbk8xkz.streamlit.app/) — Emotion-based ML music recommender built with Python, Pandas, and Streamlit.
+- **[Climate Risk Dashboard](https://github.com/Potluri-Naga-Venkata-Sai/Climate_Risk_Dashboard_Project)** — Temperature anomalies, CO₂ trends, sentiment analysis, and forecasting visualizations.
+- **[AI Plant Health Detection](https://github.com/Potluri-Naga-Venkata-Sai/AI-driven-Plant-health-detection)** — TensorFlow CNN & OpenCV pipeline for early crop leaf disease detection.
+
+### Web / Full Stack
+- **[Crackly — AI Interview Preparation Platform](https://github.com/Potluri-Naga-Venkata-Sai/Crackly)** · [Live Demo](https://crackly-woad.vercel.app) — Next.js 15, React 19, FastAPI, Supabase, OpenAI GPT-4o, Gemini, Groq, Whisper, PlayHT, Monaco Editor, and MediaPipe.
+- **[Fieldnote — Product Home Page](https://github.com/Potluri-Naga-Venkata-Sai/AcdyOn-Frontend-Assessment)** · [Live Demo](https://acdy-on-frontend-assessment.vercel.app) — React 19, TypeScript, Vite, and Tailwind CSS v4 responsive dark/light landing page.
+
+### Language-Based Systems (C++ / Java / Python)
+- **[Sol — C++ MQTT Broker](https://github.com/Potluri-Naga-Venkata-Sai/MQTT-Broker)** — Non-blocking MQTT v3.1.1 broker from scratch using macOS `kqueue`, async TCP state machine, binary packet parser, and custom Trie wildcard routing (`+` / `#`).
+- **[Smart Delivery System](https://github.com/Potluri-Naga-Venkata-Sai/Smart_Delivery_System)** — Java 8+, Maven, and MySQL (JDBC) Model-DAO-Service logistics app with Dijkstra routing, LRU caching, connection pooling, and multithreading.
+- **[End-to-End Supply Chain Analytics](https://github.com/Potluri-Naga-Venkata-Sai/End-to-End-Supply-Chain-Analytics)** — Python ETL, normalized 3NF schema (**96,069+ rows**), **30 SQL queries** (DuckDB / SQL Server), Chart.js dashboard, and Power BI DAX model.
+- **[PII Redaction Tool](https://github.com/Potluri-Naga-Venkata-Sai/pii-redaction-tool)** — Python DOCX anonymizer using Microsoft Presidio, spaCy NER, custom regex recognizers (`PAN`, `Aadhaar`, `CIN`), and Faker (`en_IN`) (**75.0% precision**).
+
+---
+
+## Recent Highlights & Certifications
+
+- **Experience:** AI-Powered NLP Intern, *Algo Tutor Academy* (Jun 2025 – Aug 2025) — fine-tuned BERT & GPT models up to **89% accuracy**.
+- **Coding Achievements:** **500+ DSA problems** solved across LeetCode, GeeksforGeeks, and HackerRank · **3 Gold Badges** (Python, Problem Solving, C++) · **5★ C++**, **4★ Python & C**.
+- **Certifications (11 total):**
+  - *Building AI Agents and Agentic Workflows* — IBM · Coursera (`2026`)
+  - *Agentic AI Certified Foundations Associate* — Oracle University (`2026`)
+  - *Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate* — Oracle University (`2026`)
+  - *Introduction to Software Engineering* — IBM · Coursera (`2026`)
+  - *Certified Essentials Automation Professional* — Automation Anywhere (`2025`)
+  - Plus 6 additional certifications across NLP, Generative AI, SQL, C, Python, and Responsive Web Design.
+
+---
+
+## Tech Stack
+
+- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide React
+- **AI & Vision:** Google Gemini `2.5-flash` API (with local fallback matcher), MediaPipe Tasks Vision (`HandLandmarker`), Web Speech API (`SpeechRecognition` & `speechSynthesis`)
+- **UI Utilities:** Radix UI primitives, React Router DOM, React Hook Form, Zod
+
+---
+
+## Local Development
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Configure optional Gemini API key for conversational AI replies
+#    (Without this key, both ATLAS-Jr and the Recruiter Bot use the built-in local matcher.)
+echo "VITE_GEMINI_API_KEY=your_gemini_api_key_here" > .env.local
+
+# 3. Start the development server
+npm run dev
 ```
-discipline is choosing between what you want now and what you want most.
-600 days. still choosing.
+
+App runs locally at **http://localhost:8080/**.
+
+### Useful Scripts
+
+```bash
+npm run build        # Production build to dist/
+npm run preview      # Preview production build locally
+npx tsc --noEmit     # TypeScript typecheck
+npm run lint         # Run ESLint
 ```
 
-</div>
+---
 
+## Deploying to Vercel
 
-</div>
+1. Push your changes to `main` (ensure `.env.local` and `node_modules/` are never committed).
+2. Import the repository at [vercel.com/new](https://vercel.com/new) with:
+   - **Framework Preset:** `Vite`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+3. Add `VITE_GEMINI_API_KEY` under **Project Settings → Environment Variables**.
+   > **Security tip:** Because `VITE_*` variables are exposed in browser bundles, restrict your Gemini API key by HTTP referrer in Google AI Studio or move Gemini calls behind a serverless function before public launch.
+4. Both **Hand Control** and **Voice Input** require HTTPS, which Vercel provides automatically.
+
+---
+
+## Key Project Structure
+
+```text
+public/
+  profile.jpeg            # Hero avatar photo
+  cv-robotics.pdf         # Robotics Engineer CV
+  cv-aiml.pdf             # AI/ML Specialized CV
+  cv-general.pdf          # General CV
+src/components/portfolio/
+  HeroSection.tsx         # Name, role badges, and avatar
+  AboutSection.tsx        # Robotics, Automation & AI/ML intro
+  ProjectsSection.tsx     # Collapsible categories + Full View + Run Pipeline triggers
+  projectPipelines.ts     # Tailored step-by-step workflow configs for all 13 projects
+  ProjectPipelineModal.tsx# Interactive animated pipeline simulator (incl. HITL gate)
+  AutomationLabSection.tsx# JD Auto-Match & CV recommender
+  ActivitySection.tsx     # Coding achievements & platform links
+  ExperienceSection.tsx   # Internship timeline
+  AcademicResultSection.tsx# Education & CGPA
+  CertificationsSection.tsx# Floating marquee + Full View spotlight modal
+  SkillsSection.tsx       # Floating 3-row marquee + Full View grid
+  RecruiterSideRails.tsx  # Sticky left/right desktop rails
+  RecruiterChatbot.tsx    # Multi-turn Gemini AI + voice chat sidebar
+  MiniRobotAssistant.tsx  # ATLAS-Jr talking/animated mascot + Guided Tour
+  HandGestureControl.tsx  # Lazy-loaded MediaPipe webcam gesture navigation
+  geminiAssistant.ts      # Gemini 2.5 Flash client + structured action parser
+  recruiterKnowledge.ts   # Local Q&A + workflow fallback engine
+  portfolioControl.ts     # Event bus for robot/chat/gesture navigation & spotlighting
+  TerminalCommands.ts     # Interactive terminal v3.0 commands
+  CVModal.tsx / CVTabs.tsx# In-app PDF previewer & download tabs
+```
+
+---
+
+## Contact
+
+- **Email:** [nagavenkatasaipotluri@gmail.com](mailto:nagavenkatasaipotluri@gmail.com)
+- **Phone:** +91 9346138559
+- **LinkedIn:** [linkedin.com/in/naga-venkata-sai-potluri](https://www.linkedin.com/in/naga-venkata-sai-potluri)
+- **GitHub:** [github.com/Potluri-Naga-Venkata-Sai](https://github.com/Potluri-Naga-Venkata-Sai)
+- **Video Portfolio:** [Watch on Google Drive](https://drive.google.com/file/d/1SFNJbVUM0eo1OreCMr3veQY7eZYIgLA0/view?usp=sharing)
