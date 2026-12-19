@@ -1,34 +1,190 @@
-# Naga Venkata Sai Potluri - AI & Software Portfolio
+<div align="center">
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Vercel-2ea44f?style=for-the-badge)](https://your-vercel-deployment.vercel.app)
-[![GitHub](https://img.shields.io/badge/💻_GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Potluri-Naga-Venkata-Sai)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](LICENSE)
+<img src=".github/assets/name-banner.svg" alt="PAVAN KUMAR" />
 
-## About Me
-I am Naga Venkata Sai Potluri, a passionate developer working on AI, Machine Learning, and interactive web applications. This portfolio showcases my projects with live demos, GitHub repositories, and data-driven dashboards.
 
-## Projects
+### Competitive Programmer | AI/ML Engineer | Ambidextrous | Systems Builder | Artist
 
-### 1. Climate Risk Dashboard
-- **Description:** Interactive dashboard visualizing climate risk indicators (temperature anomalies, CO₂ levels, extreme weather trends). Includes forecasting models and data pipelines.
-- **Tech Stack:** Python, Pandas, Plotly, Streamlit, Flask, Machine Learning
-- **GitHub:** [Link](https://github.com/Potluri-Naga-Venkata-Sai/Climate_Risk_Dashboard_Project)
-- **Live Demo:** [Vercel Link](https://your-vercel-deployment.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/-%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/murthy0x05)
+[![Portfolio](https://img.shields.io/badge/🌐%20murthy0x05.me-111?style=flat-square)](https://murthy0x05.me)
+[![LeetCode](https://img.shields.io/badge/-%20LeetCode%201609-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/murthy0x05)
+[![CodeChef](https://img.shields.io/badge/-%20CodeChef%201605-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://codechef.com/users/murthy0x05)
+[![Codeforces](https://img.shields.io/badge/-%20Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/murthy1e9)
+[![Kaggle](https://img.shields.io/badge/-%20Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/murthy0x05)
+[![AtCoder](https://img.shields.io/badge/-%20AtCoder-222?style=flat-square&logo=atcoder&logoColor=white)](https://atcoder.jp/users/murthy1e9)
+[![GeeksforGeeks](https://img.shields.io/badge/-%20GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/murthy0x05)
+</div>
 
-### 2. [Project 2 Name]
-- **Description:** Brief description of the project.
-- **Tech Stack:** List technologies
-- **GitHub:** [Link](GitHub link)
-- **Live Demo:** [Vercel Link](Vercel link)
 
-*Add all other projects here similarly.*
+---
 
-## Skills
-- **Programming & Scripting:** Python, Java, C++, JavaScript (React, Node.js)
-- **Data & ML:** Pandas, NumPy, Scikit-Learn, TensorFlow, PyTorch
-- **Web Development:** HTML, CSS, TailwindCSS, Streamlit, Flask
-- **Tools & Platforms:** Git, GitHub, Vercel, VS Code, Postman
+## `> whoami`
 
-## Contact
-- **GitHub:** [Potluri-Naga-Venkata-Sai](https://github.com/Potluri-Naga-Venkata-Sai)
-- **Vercel:** [Portfolio Deployment](https://your-vercel-deployment.vercel.app)
+```python
+class PavanKumar:
+    name        = "Pavan Kumar"
+    alias       = "murthy0x05"
+    degree      = "B.Tech CSE-AIML @ LPU"
+    cgpa        = 9.38
+    role        = "AI Performance Engineer @ Deccan AI Experts"
+    focus       = ["LLM Fine-Tuning", "ML Systems", "Competitive Programming"]
+    streak      = "485+ days on LeetCode — still going"
+    github      = "3,185+ contributions in the last 12 months"
+
+    def mission(self):
+        return "Build intelligent systems that actually work at scale."
+```
+
+---
+
+## `> experience`
+
+**AI Performance Engineer** — *Deccan AI Experts* `March 2026`
+
+```
+▲ +18% ROUGE-L     ▲ +15% BLEU     ▼ −22% hallucinated outputs
+```
+
+Fine-tuned large language models via supervised and instruction tuning. Evaluated outputs with ROUGE-1, ROUGE-2, ROUGE-L and BLEU. Conducted deep error analysis on low-scoring samples to drive targeted improvements.
+
+`LLM Fine-Tuning` · `PyTorch` · `Transformers` · `ROUGE` · `BLEU` · `Generative AI`
+
+---
+
+## `> projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏦 Credit Risk Assessment (ML)**
+
+`92.8% AUC` · `−15% missed defaults` · `+12% F1 over baseline`
+
+ML pipeline on 10k+ loan applications. Tackled 1:10 class imbalance with SMOTE. XGBoost decisively outperforms Logistic Regression.
+
+`Python` `XGBoost` `SMOTE` `scikit-learn` `Pandas`
+
+</td>
+<td width="50%" valign="top">
+
+**🌐 UDP DNS Resolver**
+
+`<5ms resolution` · `65% LRU cache hit rate` · `100+ concurrent queries`
+
+Built from scratch — Trie-based lookup, LRU caching, full UDP protocol. Zero dependencies.
+
+`C` `Trie` `LRU Cache` `UDP` `Networking`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**📨 Apache Kafka Broker**
+
+`5,000+ msg/sec` · `multi-topic retrieval` · `log persistence`
+
+C++ message broker with offset management and binary serialization over TCP sockets.
+
+`Java` `C++` `TCP Sockets` `Kafka Protocol` `Serialization`
+
+</td>
+<td width="50%" valign="top">
+
+**✍️ Handwritten Digit Recognition (CNN)**
+
+`99% accuracy` · `60,000 MNIST images` · `real-time prediction UI`
+
+TensorFlow/Keras CNN with full preprocessing, tuning, and a deployed live prediction interface.
+
+`Python` `TensorFlow/Keras` `NumPy` `Matplotlib` `Jupyter`
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> stack`
+
+**Languages**
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI / ML**
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+
+---
+
+## `> competitive programming`
+
+<div align="center">
+
+| Platform | Rating | Status | Highlight |
+|----------|--------|--------|-----------|
+| 🟡 LeetCode | **1609** | Active | **485+ day streak · 800+ solved** |
+| 🟤 CodeChef | **1605** | ⭐⭐⭐ Div 2 | Global ranks: 235, 381, 637 · 20+ contests |
+| 🔵 Coding Ninjas | **1808** | Grand Master | Specialist · 10+ contests |
+| 🟢 GeeksForGeeks | **280+** | Active | 50d POTD streak · 60+ solved |
+| ⚫ GitHub | **3,185+** | Streak | Contributions — last 12 months |
+
+</div>
+
+---
+
+## `> certifications`
+
+- 🍃 **MongoDB Fundamentals** — Hands-on NoSQL training · *GitHub Learning · Nov 2025*
+- 📐 **Design & Analysis of Algorithms** — Top 5% performance · *NPTEL · Feb 2025*
+
+---
+
+## `> education`
+
+<div align="center">
+
+| Degree | Institution | Year | Score |
+|--------|-------------|------|-------|
+| B.Tech CSE-AIML | Lovely Professional University | 2023 – Present | **9.38 CGPA** |
+| Class XII · BIEAP | Narayana Junior College | 2021 – 2023 | **98.1%** |
+| Class X · BSEAP | Narayana Group of Schools | 2020 – 2021 | **99%** |
+
+</div>
+
+---
+
+<div align="center">
+
+**murthy0x05@gmail.com** · **+91 86884 77224** · [murthy0x05.me](https://murthy0x05.me)
+
+![Visitor Count](https://komarev.com/ghpvc/?username=murthy0x05&style=flat-square&color=1d9e75&label=profile+views)
+
+```
+discipline is choosing between what you want now and what you want most.
+600 days. still choosing.
+```
+
+</div>
+
+
+</div>
